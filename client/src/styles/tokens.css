@@ -1,0 +1,65 @@
+/* ==========================================================================
+   DESIGN SYSTEM TOKENS — ANU PREETHA T PORTFOLIO
+   Deep Midnight + Soft Purple + Electric Blue Futuristic Glassmorphism
+   ========================================================================== */
+
+:root {
+  /* Core Palette */
+  --color-bg-primary: #080B14;
+  --color-bg-secondary: #111827;
+  --color-bg-elevated: rgba(17, 24, 39, 0.72);
+  --color-bg-glass: rgba(17, 24, 39, 0.55);
+
+  /* Brand & Accent Colors */
+  --color-accent-purple: #8B5CF6;
+  --color-accent-purple-soft: rgba(139, 92, 246, 0.16);
+  --color-accent-blue: #38BDF8;
+  --color-accent-blue-soft: rgba(56, 189, 248, 0.14);
+
+  /* Typography Colors */
+  --color-text-primary: #F8FAFC;
+  --color-text-secondary: #CBD5E1;
+  --color-text-muted: #94A3B8;
+
+  /* Borders & Hairlines */
+  --color-border-subtle: rgba(248, 250, 252, 0.08);
+  --color-border-hover: rgba(139, 92, 246, 0.42);
+  --color-border-focus: rgba(56, 189, 248, 0.65);
+
+  /* Status Colors */
+  --color-status-success: #10B981;
+  --color-status-warning: #F59E0B;
+  --color-status-error: #EF4444;
+
+  /* Typography Families */
+  --font-display: 'Space Grotesk', system-ui, -apple-system, sans-serif;
+  --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+
+  /* Glassmorphism & Glow Shadows */
+  --blur-glass: blur(16px);
+  --shadow-glass: 0 8px 32px rgba(0, 0, 0, 0.45);
+  --shadow-glow-purple: 0 0 36px rgba(139, 92, 246, 0.25);
+  --shadow-glow-blue: 0 0 36px rgba(56, 189, 248, 0.22);
+
+  /* Radii & Spacing Rhythm */
+  --radius-sm: 0.5rem;
+  --radius-md: 0.875rem;
+  --radius-lg: 1.25rem;
+  --radius-xl: 1.75rem;
+  --section-py: clamp(4.5rem, 8vw, 7.5rem);
+
+  /* Motion Timing */
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --duration-fast: 180ms;
+  --duration-normal: 320ms;
+  --duration-slow: 600ms;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --duration-fast: 0ms;
+    --duration-normal: 0ms;
+    --duration-slow: 0ms;
+  }
+}
